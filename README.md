@@ -1,5 +1,7 @@
 # CyberWatch
 
+[![Tests](https://github.com/solve-error404/cyberwatch/actions/workflows/tests.yml/badge.svg)](https://github.com/solve-error404/cyberwatch/actions/workflows/tests.yml)
+
 **Personal Security Command Center**  
 Building security. Solving problems.  
 Created by **Error_404** — GitHub: **solve-error404**.
